@@ -1,0 +1,2 @@
+❗️[QuickAuth](https://github.com/QuickFire-Corp/QuickAuth/tree/editing) - An authorization system built into the virtual server proxy system of the velocity server (Limbo). We openly say that we use source code from the authors of [Elytrium](https://elytrium.net/) in the form of [LimboAuth ](https://github.com/Elytrium/LimboAuth)as a basis! We took only the basics, improving the code in order to use it in conjunction with our site based on [Invision Community](https://invisioncommunity.com/).
+***
