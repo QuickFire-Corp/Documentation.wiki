@@ -2,7 +2,7 @@
 * [Home][home]
 
 * [Technical documentation][techdocs]
- * [QuickAuth][quickauth]
+ *  [QuickAuth][quickauth]
 
 * [User manual][usermanual]
 
