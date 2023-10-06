@@ -1,7 +1,7 @@
 
 * [Home][home]
 * [Technical documentation][techdocs]
-  * [QuickAuth][quickauth]
+   * [QuickAuth][quickauth]
 * [User manual][usermanual]
 
 [home]: https://github.com/QuickFire-Corp/Documentation/wiki/Home
