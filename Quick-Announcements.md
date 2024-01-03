@@ -1,0 +1,1 @@
+[Quick Announcements](https://github.com/QuickFire-Corp/QuickAnnouncement) is a announcements plugin made for velocity. It is very simple to use and maintain. Its code is clean and easy to understand.
