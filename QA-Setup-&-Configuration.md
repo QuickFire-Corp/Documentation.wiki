@@ -31,6 +31,7 @@ We'll quickly go over what each one represents.
 5. Send 404, this message shows up when the announcement by the given id does not exist in the send command
 6. Send Player 404, this message shows up when the player by the given username is not online in the send command
 
+> [!NOTE]
 > The messages are all deserialized to the MiniMessage format, meaning you can freely format the text using MiniMessage. 
 
 Now we get to the main part, the announcements themselves.
@@ -70,6 +71,7 @@ We'll go over what each one means.
 6. The 'subtitle' attribute is a string, this is the subtitle, leave blank if unwanted
 7. The `send_actionbar` attribute is a string, this is the text that will be shown in the actionbar, leave blank if unwanted
 
+> [!NOTE]
 > The `send_message`, `title`, `subtitle` and `send_actionbar` are all deserialized to the MiniMessage format, meaning you can freely format the text using MiniMessage.
 
 ## The Commands
