@@ -82,4 +82,4 @@ The plugin currently consists of only two commands:
 1. The qa reload command will update the latest configuration and reset all announcements.
 2. The qa send command consists of two attributes, the `player` attribute which is just the player's username who you want to send the announcement and the `id` attribute which is the id of the announcement you wish to send
 
-These command require the permissions `qa.reload` & `qa.send` in order to use.
+These commands require the permission `qa.admin` in order to use.
