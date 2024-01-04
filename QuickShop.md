@@ -1,4 +1,4 @@
-QuickShop is designed to sync the Minecraft server with the Invision Community site, through purchases, ranks, and account credit.
+[QuickShop](https://github.com/QuickFire-Corp/QuickShop/tree/rewrite) is designed to sync the Minecraft server with the Invision Community site, through purchases, ranks, and account credit.
 
 # Features
 - Purchase sync
