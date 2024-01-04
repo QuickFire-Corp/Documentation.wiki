@@ -6,6 +6,9 @@
       * [Details][Details]
    * [Quick Announcements][QuickAnnouncements]
       * [Quick Announcements Setup][QASetup]
+   * [QuickShop][QuickShop]
+      * [Setup][Setup]
+      * [Details][Details]
 * [User manual][usermanual]
 
 [home]: https://github.com/QuickFire-Corp/Documentation/wiki/Home
