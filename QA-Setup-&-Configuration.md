@@ -11,6 +11,12 @@ The first thing you'll see is the time unit:
 ```
 This is pretty self explanatory. It represents the time duration type between announcements. This setting applies to all announcements, so if you set it to, for example, seconds then the `interval` between announcements will be seconds.
 
+```yaml
+  # Cool-down between each announcement
+  interval: 5
+```
+This is the time duration itself, it represents the cool-down between each announcement.
+
 The second thing you will notice are the messages:
 ```yaml
   messages:
@@ -40,7 +46,7 @@ Now we get to the main part, the announcements themselves.
 announcements:
   -
     id: "announcement_one"
-    interval: 10
+    sequence: 1
     excluded_servers:
       - 'lobby'
     send_message:
@@ -54,7 +60,7 @@ announcements:
 ```
 The announcements are a list of objects. Each object is one announcement. The object consists of the following attributes:
 - id
-- interval
+- sequence
 - excluded_servers
 - send_message
 - title
@@ -64,7 +70,7 @@ The announcements are a list of objects. Each object is one announcement. The ob
 We'll go over what each one means.
 
 1. The `id` attribute can be any string, this is used when sending an announcement to a specific player using the `/qa send` command
-2. The `interval` attribute is a integer, this represents the amount of seconds/minutes/hours this specific announcement will wait before sending itself to the players again.
+2. The `sequence` attribute is a integer, this represents the order in which the announcements will be sent. The lower the number the higher the priority that announcement will have in the sequence queue.
 3. The `excluded_servers` attribute is a list of strings, here you can put all the servers you don't want to receive this specific announcement (case sensitive)
 4. The `send_message` attribute is a list of strings, this is the chat text of the announcement
 5. The `title` attribute is a string, this is the title of the announcement, leave blank if unwanted
